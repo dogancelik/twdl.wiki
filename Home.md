@@ -4,12 +4,12 @@ Welcome to the twdl wiki!
 
 ### Download tweets from a text file
 
-##### tweets.txt
+##### 1. Create a file named `tweets.txt` with the text below:
 ```
 https://twitter.com/Twitter/status/1067955850931855361
 https://twitter.com/Twitter/status/1065406263612399617
 ```
-##### Console
+##### 2. Type the command into the terminal
 ```sh
 twdl -l tweets.txt
 ```
