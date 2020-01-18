@@ -4,15 +4,25 @@ Welcome to the twdl wiki!
 
 ### Download tweets from a text file
 
-##### 1. Create a file named `tweets.txt` with the text below:
+#### 1. Create a file named `tweets.txt` with the text below:
 ```
 https://twitter.com/Twitter/status/1067955850931855361
 https://twitter.com/Twitter/status/1065406263612399617
 ```
-##### 2. Type the command into the terminal
+#### 2. Type the command into the terminal
 ```sh
 twdl -l tweets.txt
 ```
+
+### Separate images by username
+
+```sh
+twdl -f "#username#/#original#" \
+    https://twitter.com/Twitter/status/1067955850931855361 \
+    https://twitter.com/firefox/status/1204042022509850625
+```
+
+Available variables: `#tweet_id#, #original#, #username#`
 
 ### Embed metadata into downloaded media files
 
