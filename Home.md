@@ -37,13 +37,3 @@ If you pass `-d`, it will also write any text you want to add additionally.
 ```sh
 twdl -d "this is an example" https://twitter.com/Twitter/status/1067955850931855361
 ```
-
-### Upload from clipboard (Windows only)
-
-This script requires [nircmd](https://www.nirsoft.net/utils/nircmd.html).
-
-```sh
-@echo off
-nircmdc.exe clipboard saveimage %TEMP%\clipboard.png
-imgops.exe search %TEMP%\clipboard.png
-```
