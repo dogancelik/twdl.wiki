@@ -24,12 +24,18 @@ twdl -f "#username#/#original#" \
 
 Available variables: `#tweet_id#, #original#, #username#`
 
-### Embed metadata into downloaded media files
+### Embed metadata / data into downloaded media files
 
-If you pass `-s` to twdl, it will use *exiftool* to write tweet and media URL to the file inside the IPTC metadata block (if possible).
+If you pass `-e` to twdl, it will use *exiftool* to write tweet and media URL to the file inside the IPTC metadata block (if possible).
 
 ```sh
-twdl -s https://twitter.com/Twitter/status/1067955850931855361
+twdl -e https://twitter.com/Twitter/status/1067955850931855361
+```
+
+If you pass `-d`, it will also write any text you want to add additionally.
+
+```sh
+twdl -d "this is an example" https://twitter.com/Twitter/status/1067955850931855361
 ```
 
 ### Upload from clipboard (Windows only)
