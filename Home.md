@@ -31,3 +31,13 @@ If you pass `-s` to twdl, it will use *exiftool* to write tweet and media URL to
 ```sh
 twdl -s https://twitter.com/Twitter/status/1067955850931855361
 ```
+
+### Upload from clipboard (Windows only)
+
+This script requires [nircmd](https://www.nirsoft.net/utils/nircmd.html).
+
+```sh
+@echo off
+nircmdc.exe clipboard saveimage %TEMP%\clipboard.png
+imgops.exe search %TEMP%\clipboard.png
+```
