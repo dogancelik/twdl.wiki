@@ -37,3 +37,11 @@ If you pass `-d`, it will also write any text you want to add additionally.
 ```sh
 twdl -d "this is an example" https://twitter.com/Twitter/status/1067955850931855361
 ```
+
+### Replace file date with tweet date
+
+You can use multiple flags:
+
+```sh
+twdl -e -t https://twitter.com/Twitter/status/1067955850931855361
+```
