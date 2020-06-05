@@ -4,6 +4,10 @@ twdl uses a program called [ExifTool](https://www.exiftool.org/) and a Node.js l
 
 You can view and edit the metadata of images using [IrfanView](https://www.irfanview.com/).
 
+1. Open an image
+2. Click menu item `Image > Information`
+3. Click `Comment`
+
 ## Videos
 
 You can embed metadata in videos but they are not visible in Windows Explorer > Properties > Details tab. You can view the video metadata using ExifTool itself.
