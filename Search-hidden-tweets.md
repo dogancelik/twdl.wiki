@@ -17,6 +17,9 @@ set TWDL_COOKIE=_twitter_sess=[value];ads_prefs=[value];auth_token=[value];ct0=[
 twdl [tweet url]
 ```
 
+**⚠⚠⚠ Warning: If you are using a Batch file to set the environment variable,
+you need to escape `%` as `%%`, otherwise it will NOT work.**
+
 To get your Twitter cookies, go to `twitter.com`, press <kbd>F12</kbd> or <kbd>Ctrl + Shift + K</kbd> (Firefox), go to console and type:
 
 ![copy cookie](https://user-images.githubusercontent.com/486818/84583862-94572f80-ae06-11ea-9fa4-ef32e31f058c.png)
