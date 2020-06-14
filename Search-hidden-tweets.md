@@ -1,11 +1,14 @@
-When using Twitter API, you should probably pass your cookies too, to see tweets that are hidden from public searching.
+*twdl* initially uses Twitter API (faster) then it falls back to Puppeteer / Chromium (slower).
+
+So you should probably pass your cookies to see tweets that might be
+hidden from public searching so it doesn't fall back to Puppeteer.
 
 You can pass cookies in two ways:
 
 1. Using `TWDL_COOKIE` environment variable.
 2. Passing `-k` (cookie) argument
 
-Because cookie value is a long value, I recommend that you use the environment variable.
+Because cookie is a long value, I recommend that you use the environment variable method.
 
 # Example using `TWDL_COOKIE`
 
