@@ -19,6 +19,8 @@ console.log('Finished');
 ```js
 const twdl = require('twdl');
 
+const tweetUrls = [ /* … */ ];
+
 var mediaUrls = [];
 
 function downloadUrl(mediaUrl, tweetUrl, mediaData, options) {
