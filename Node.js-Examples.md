@@ -28,7 +28,11 @@ function downloadUrl(mediaUrl, tweetUrl, mediaData, options) {
 	return mediaUrl;
 }
 
-var results = await twdl.downloadUrls(tweetUrls, { downloadUrlFn: downloadUrl });
+const options = {
+	downloadUrlFn: downloadUrl
+};
+
+var results = await twdl.downloadUrls(tweetUrls, options);
 
 console.log('Media URLs', mediaUrls);
 console.log('Results', results);
