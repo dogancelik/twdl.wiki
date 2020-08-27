@@ -1,4 +1,4 @@
-# Download a set of tweets with metadata
+## Download a set of tweets with metadata
 
 ```js
 const twdl = require('twdl');
@@ -12,4 +12,22 @@ const options = {
 await twdl.downloadUrls(tweetUrls, options);
 
 console.log('Finished');
+```
+
+## Get media URLs instead of downloading
+
+```js
+const twdl = require('twdl');
+
+var mediaUrls = [];
+
+function downloadUrl(mediaUrl, tweetUrl, mediaData, options) {
+	mediaUrls.push(mediaUrl);
+	return mediaUrl;
+}
+
+var results = await twdl.downloadUrls(tweetUrls, { downloadUrlFn: downloadUrl });
+
+console.log('Media URLs', mediaUrls);
+console.log('Results', results);
 ```
