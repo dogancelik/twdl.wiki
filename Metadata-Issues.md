@@ -12,8 +12,12 @@ You can view and edit the metadata of images using [IrfanView](https://www.irfan
 
 You can embed metadata in videos but they are not visible in Windows Explorer > Properties > Details tab. You can view the video metadata using ExifTool itself.
 
-If you want to view a video's metadata, go to `%appdata%\npm\node_modules\twdl\node_modules\exiftool-vendored.exe\bin\`, run the following command:
+If you want to view a video's tweet metadata, run the following command:
 
-```sh
-exiftool.exe C:\path\to\your\video.mp4
+```batch
+rem path to exiftool executable
+doskey exiftool="%appdata%\npm\node_modules\twdl\node_modules\exiftool-vendored.exe\bin\exiftool.exe"
+
+rem show comment only
+exiftool -p "$Comment" "C:\path\to\your\video.mp4"
 ```
