@@ -1,0 +1,13 @@
+```sh
+# How many URLs are stored in the store (Added in v2.6.0)
+TWDL_CACHE_MAX=500
+
+# How long caches are stored in the store (Added in v2.6.0)
+TWDL_CACHE_TTL=3600 # 1 hour
+
+# Cache store path (Added in v2.6.0)
+TWDL_CACHE_PATH=%TMP%\twdl-cache.json
+
+# Authentication cookie for Twitter.com
+TWDL_COOKIE=… # See Wiki > Cookie page
+```
