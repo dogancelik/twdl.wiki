@@ -10,4 +10,7 @@ TWDL_CACHE_PATH=%TMP%\twdl-cache.json
 
 # Authentication cookie for Twitter.com
 TWDL_COOKIE=… # See "Hidden Tweets" page
+
+# Debug logs
+DEBUG=twdl:*
 ```
