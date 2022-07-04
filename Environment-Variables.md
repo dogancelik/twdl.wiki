@@ -9,5 +9,5 @@ TWDL_CACHE_TTL=3600 # 1 hour
 TWDL_CACHE_PATH=%TMP%\twdl-cache.json
 
 # Authentication cookie for Twitter.com
-TWDL_COOKIE=… # See Wiki > Cookie page
+TWDL_COOKIE=… # See "Hidden Tweets" page
 ```
