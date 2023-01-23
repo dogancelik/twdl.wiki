@@ -43,3 +43,12 @@ You can use multiple flags:
 ```sh
 twdl download -e -t https://twitter.com/Twitter/status/1067955850931855361
 ```
+
+## Disable cache
+If you download a tweet, it will save the details to its cache in `%TEMP%\twdl-cache.json`.
+
+To disable it, pass the argument: `--no-cache`:
+
+```sh
+twdl download --no-cache https://twitter.com/Twitter/status/1067955850931855361
+```
