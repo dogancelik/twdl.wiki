@@ -11,8 +11,8 @@ TWDL_CACHE_PATH=%TMP%\twdl-cache.json
 # Authentication cookie for Twitter.com
 TWDL_COOKIE=… # See "Hidden Tweets" page
 
-# Use this Nitter instance only
-TWDL_NITTER_INSTANCE=https://nitter.privacydev.net
+# Override Nitter instances
+TWDL_NITTER_INSTANCES=https://nitter.privacydev.net,https://nitter.kavin.rocks
 
 # Debug logs
 DEBUG=twdl:*
