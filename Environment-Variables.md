@@ -11,6 +11,9 @@ TWDL_CACHE_PATH=%TMP%\twdl-cache.json
 # Authentication cookie for Twitter.com
 TWDL_COOKIE=… # See "Hidden Tweets" page
 
+# Debug Puppeteer (JSON)
+TWDL_PUPPETEER_OPTS={"devtools":true,"slowMo":100,"headless":false}
+
 # Override Nitter instances
 TWDL_NITTER_INSTANCES=https://nitter.privacydev.net,https://nitter.kavin.rocks
 
