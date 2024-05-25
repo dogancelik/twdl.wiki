@@ -1,24 +1,34 @@
-*twdl* initially uses Twitter API (faster) then it falls back to Puppeteer / Chromium (slower).
-
-So you should probably pass your cookies to see tweets that might be
-hidden from public searching so it doesn't fall back to Puppeteer.
+*twdl* by default uses Puppeteer (Chromium) to fetch tweets.  
+If you want Twdl to download restricted/protected content, you need to pass cookies to Twdl.
 
 You can pass cookies in two ways:
 
-1. Using `TWDL_COOKIE` environment variable.
+1. **Recommended:** Using `TWDL_COOKIE` environment variable (supports file paths and JSON arrays).
 2. Passing `-k` (cookie) argument
 
 Because cookie is a long value, I recommend that you use the environment variable method.
 
 # Example using `TWDL_COOKIE`
 
+1. First, you need to install a Cookie extension to export Twitter cookies.
+   I use [Cookie-Editor](https://cookie-editor.com/).
+2. After installing it, you need to export Twitter cookies as JSON and save them to a file (e.g. `C:\twitter_cookie.json`).  
+   The only necessary cookie entry in the exported JSON array is the object with `"name": "auth_token"`  
+   So you can delete the rest of the object if you wish.
+3. After saving the file, we set `TWDL_COOKIE` environment variable to use this JSON file.
+4. Now Twdl will load this cookie file in Puppeteer and you will be able to see restricted tweets.
+
 ```
-set TWDL_COOKIE=_twitter_sess=[value];ads_prefs=[value];auth_token=[value];ct0=[value];dnt=1;external_referer=[value];guest_id=[value];kdt=[value];personalization_id=[value];remember_checked_on=[value];twid=[value];
+set TWDL_COOKIE=C:\twitter_cookie.json
 twdl [tweet url]
 ```
 
-**⚠⚠⚠ Warning: If you are using a Batch file to set the environment variable,
-you need to escape `%` as `%%`, otherwise it will NOT work.**
+## Old cookie method for Twitter API (deprecated)
+
+**⚠⚠⚠ This is deprecated, ignore this section below.**
+
+Warning: If you are using a Batch file to set the environment variable,
+you need to escape `%` as `%%`, otherwise it will NOT work.
 
 To get your Twitter cookies, go to `twitter.com`, press <kbd>F12</kbd> or <kbd>Ctrl + Shift + K</kbd> (Firefox), go to console and type:
 
