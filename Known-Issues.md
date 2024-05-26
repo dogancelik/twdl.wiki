@@ -1,4 +1,9 @@
-# Tweet downloads with "0 items"
+# Unrelated videos are downloaded (Puppeteer)
+
+v2.11.0-beta.0 has a problem where it downloads unrelated videos.
+I will fix this later.
+
+# Tweet downloads with "0 items" (Nitter)
 
 twdl uses [Nitter instances](https://github.com/zedeus/nitter/wiki/Instances)
 to pull image and video URLs from tweets.  
