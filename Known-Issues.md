@@ -1,7 +1,8 @@
 # Unrelated videos are downloaded (Puppeteer)
 
 v2.11.0-beta.0 has a problem where it downloads unrelated videos.
-I will fix this later.
+~~I will fix this later.~~
+This should be fixed with v2.11.0 (stable).
 
 # Tweet downloads with "0 items" (Nitter)
 
