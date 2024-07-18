@@ -1,4 +1,4 @@
-# v2.11.0 (beta)
+# v2.11.0
 
 * You can shorten scraper flag like this: `-s p,n` (use Puppeteer & Nitter)
 * Change default scraper to Puppeteer because Nitter does not work anymore.
