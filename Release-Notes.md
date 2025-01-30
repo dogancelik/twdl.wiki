@@ -1,3 +1,7 @@
+# v2.12.0 (beta)
+
+* Download videos without login (unless it's a "login required" video)
+
 # v2.11.0
 
 * You can shorten scraper flag like this: `-s p,n` (use Puppeteer & Nitter)
